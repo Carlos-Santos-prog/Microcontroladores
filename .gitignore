@@ -1,3 +1,20 @@
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+.history/
+
+# Respaldos y temporales del editor
+*~
+*.bak
+*.bak.*
+*.FCBak
+*-backups/
+
+# Archivos temporales de KiCad
+*.lck
+por*.kicad_prl
+
 # Prerequisites
 *.d
 
