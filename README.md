@@ -18,22 +18,23 @@ telemetría en la pantalla del mando. Proyecto del curso de Microcontroladores
 
 ## Participantes
 
-Equipo Delta · ITLA.
+Equipo Delta · ITLA. El detalle de cada integrante está en
+[`documentacion/INTEGRANTES.md`](documentacion/INTEGRANTES.md).
 
-| Nombre | Rol |
-| --- | --- |
-| Johniel David Peña Bencosme | Programación |
-| Elvis A. Encarnación Ramírez | Diseño mecánico |
-| Gabriel Rodríguez Arredondo | Mecánica de movimiento |
-| Carlos Alexander Arias Santos | Diseño electrónico (PCB) |
-| Lia Marie Hernández Corsino | Documentación y asistencia de programación |
-| Rayvelis Martínez Salcedo | Diseño electrónico asociado |
+| Nombre | Matrícula | Rol |
+| --- | --- | --- |
+| Elvis A. Encarnación Ramírez | 2025-0441 | Diseño mecánico |
+| Johniel David Peña Bencosme | 2024-0725 | Programación |
+| Gabriel Rodríguez Arredondo | 2025-0445 | Mecánica de movimiento |
+| Carlos Alexander Arias Santos | 2025-0510 | Diseño electrónico (PCB) |
+| Lia Marie Hernández Corsino | 2025-0452 | Documentación y asistencia de programación |
+| Rayvelis Martínez Salcedo | 2024-2223 | Diseño electrónico asociado |
 
 ## Estructura del repositorio
 
 ```
 .
-├── documentacion/           Requisitos, descripción e ideas del proyecto
+├── documentacion/           Requisitos, integrantes, descripción e ideas
 ├── hardware/
 │   ├── pcb/                 Diseño electrónico en KiCad
 │   │   ├── kicad/           Proyecto PCB_DELTA_Car y hojas del esquemático
